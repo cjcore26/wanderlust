@@ -7,7 +7,7 @@ const razorpay = new Razorpay({
 })
 
 const Booking = require('../models/Booking')
-const Property = require('../models/Property')
+const Property = require('../models/property')
 const Notification = require('../models/Notification')
 
 
