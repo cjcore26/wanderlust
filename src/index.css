@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+    --color-lagoon: #0f4c5c;
+    --color-sun: #f2a93b;
+    --color-mist: #f3f7f6;
+    --color-ink: #14282e;
+
+    --font-display: "Bricolage Grotesque", sans-serif;
+    --font-sans: "Figtree", sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    @apply m-0 min-h-screen bg-white font-sans text-ink antialiased;
+}
+
+h1,
+h2,
+h3 {
+    @apply font-display;
+}
+
+button {
+    @apply cursor-pointer;
+}
+
+.field {
+    @apply w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-ink outline-none transition;
+}
+
+.field:focus {
+    @apply border-lagoon ring-2 ring-lagoon/20;
+}
+
+.field::placeholder {
+    @apply text-slate-400;
+}
+
+.btn {
+    @apply rounded-xl bg-lagoon px-6 py-3 font-semibold text-white transition duration-300 hover:brightness-125 focus:outline-none focus:ring-2 focus:ring-lagoon focus:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50;
+}
+
+.wrap {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6;
+}
+
+::selection {
+    @apply bg-lagoon text-white;
+}
