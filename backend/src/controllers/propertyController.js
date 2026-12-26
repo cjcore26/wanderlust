@@ -1,4 +1,4 @@
-const Property = require('../models/property')
+const Property = require('../models/Property')
 
 // Create Property
 const createProperty = async (req, res) => {
