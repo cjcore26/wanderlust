@@ -4,7 +4,7 @@ const jwt = require('jsonwebtoken')
 const crypto = require('crypto')
 const transporter = require('../../config/mailer')
 const Booking = require('../models/Booking')
-const Property = require('../models/Property')
+const Property = require('../models/property')
 
 // ================= SIGNUP =================
 const signup = async (req, res) => {
