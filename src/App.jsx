@@ -12,6 +12,7 @@ import MyListings from './pages/MyListings'
 import MyBookings from './pages/MyBookings'
 import Profile from './pages/Profile'
 import HostDashboard from './pages/HostDashboard'
+import HostBookings from './pages/HostBookings'
 
 
 export default function App() {
@@ -41,6 +42,8 @@ export default function App() {
                 <Route path="/profile/*" element={<Profile />} />
 
                 <Route path="/host/dashboard" element={<HostDashboard />} />
+
+                <Route path="/host/bookings" element={<HostBookings />} />
 
                 <Route
                     path="*"

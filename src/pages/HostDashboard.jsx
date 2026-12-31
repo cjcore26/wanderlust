@@ -110,6 +110,13 @@ export default function HostDashboard() {
                     >
                         Manage Listings
                     </Link>
+
+                    <Link
+                        to="/host/bookings"
+                        className="border rounded-xl px-5 py-3"
+                    >
+                        Manage Bookings
+                    </Link>
                 </div>
             </div>
 
