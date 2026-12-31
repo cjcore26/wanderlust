@@ -398,6 +398,10 @@ const getHostBookings = async (req, res) => {
 
         const propertyIds = properties.map(property => property._id)
 
+
+        console.log("Logged-in Host ID:", req.user._id)
+        console.log("Host Property IDs:", propertyIds)
+
         // Find bookings for host properties
         const bookings = await Booking.find({
             property: { $in: propertyIds }
