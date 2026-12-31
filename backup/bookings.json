@@ -1,0 +1,459 @@
+[{
+  "_id": {
+    "$oid": "6b2b59aeb9507a267564f1ed"
+  },
+  "property": {
+    "$oid": "6b2a3162b956d5c4164d0b41"
+  },
+  "user": {
+    "$oid": "6b2a2f2ce7c6aef622addc38"
+  },
+  "checkIn": {
+    "$date": "2026-12-23T00:00:00.000Z"
+  },
+  "checkOut": {
+    "$date": "2026-12-25T00:00:00.000Z"
+  },
+  "guests": 3,
+  "totalPrice": 8200,
+  "status": "cancelled",
+  "createdAt": {
+    "$date": "2026-12-23T05:18:38.044Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-23T08:53:37.673Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b2b8ab06ac3f75158f3f9e1"
+  },
+  "property": {
+    "$oid": "6b2a315fb956d5c4164d0b40"
+  },
+  "user": {
+    "$oid": "6b2a2f2be7c6aef622addc36"
+  },
+  "checkIn": {
+    "$date": "2026-12-31T18:30:00.000Z"
+  },
+  "checkOut": {
+    "$date": "2027-01-04T18:30:00.000Z"
+  },
+  "guests": 2,
+  "nights": 4,
+  "basePrice": 15600,
+  "serviceFee": 1560,
+  "totalPrice": 17160,
+  "status": "cancelled",
+  "createdAt": {
+    "$date": "2026-12-23T08:47:44.650Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-23T08:54:01.635Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b2b8c448ce6ae0ff19c67d0"
+  },
+  "property": {
+    "$oid": "6b2a315fb956d5c4164d0b40"
+  },
+  "user": {
+    "$oid": "6b2a2f2be7c6aef622addc36"
+  },
+  "checkIn": {
+    "$date": "2026-12-31T18:30:00.000Z"
+  },
+  "checkOut": {
+    "$date": "2027-01-04T18:30:00.000Z"
+  },
+  "guests": 2,
+  "nights": 4,
+  "basePrice": 15600,
+  "serviceFee": 1560,
+  "totalPrice": 17160,
+  "status": "cancelled",
+  "createdAt": {
+    "$date": "2026-12-23T08:54:28.478Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-23T09:01:55.476Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b2b8c928ce6ae0ff19c67d1"
+  },
+  "property": {
+    "$oid": "6b2a315fb956d5c4164d0b40"
+  },
+  "user": {
+    "$oid": "6b2a2f2be7c6aef622addc35"
+  },
+  "checkIn": {
+    "$date": "2027-01-04T18:30:00.000Z"
+  },
+  "checkOut": {
+    "$date": "2027-01-06T18:30:00.000Z"
+  },
+  "guests": 2,
+  "nights": 2,
+  "basePrice": 7800,
+  "serviceFee": 780,
+  "totalPrice": 8580,
+  "status": "confirmed",
+  "createdAt": {
+    "$date": "2026-12-23T08:55:46.290Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-23T08:55:46.290Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b2b8e228ce6ae0ff19c67d2"
+  },
+  "property": {
+    "$oid": "6b2a315fb956d5c4164d0b40"
+  },
+  "user": {
+    "$oid": "6b2a2f2be7c6aef622addc34"
+  },
+  "checkIn": {
+    "$date": "2026-12-31T18:30:00.000Z"
+  },
+  "checkOut": {
+    "$date": "2027-01-04T18:30:00.000Z"
+  },
+  "guests": 2,
+  "nights": 4,
+  "basePrice": 15600,
+  "serviceFee": 1560,
+  "totalPrice": 17160,
+  "status": "confirmed",
+  "createdAt": {
+    "$date": "2026-12-23T09:02:26.464Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-23T09:02:26.464Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b2df604fd1b325f70ea9d25"
+  },
+  "property": {
+    "$oid": "6b2a3162b956d5c4164d0b41"
+  },
+  "user": {
+    "$oid": "6b2ba28b64c948afcdd0f89e"
+  },
+  "checkIn": {
+    "$date": "2026-12-25T18:30:00.000Z"
+  },
+  "checkOut": {
+    "$date": "2026-12-26T18:30:00.000Z"
+  },
+  "guests": 2,
+  "nights": 1,
+  "basePrice": 4100,
+  "serviceFee": 410,
+  "totalPrice": 4510,
+  "status": "confirmed",
+  "createdAt": {
+    "$date": "2026-12-25T04:50:12.742Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-25T04:50:12.742Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b2e00002fd45f084836ac84"
+  },
+  "property": {
+    "$oid": "6b2a3156b956d5c4164d0b3d"
+  },
+  "user": {
+    "$oid": "6b2ba28b64c948afcdd0f89e"
+  },
+  "checkIn": {
+    "$date": "2027-01-30T18:30:00.000Z"
+  },
+  "checkOut": {
+    "$date": "2027-02-01T18:30:00.000Z"
+  },
+  "guests": 3,
+  "nights": 2,
+  "basePrice": 10200,
+  "serviceFee": 1020,
+  "totalPrice": 11220,
+  "status": "confirmed",
+  "createdAt": {
+    "$date": "2026-12-25T05:32:48.877Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-25T05:32:48.877Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b2e00c12fd45f084836ac87"
+  },
+  "property": {
+    "$oid": "6b2a3162b956d5c4164d0b41"
+  },
+  "user": {
+    "$oid": "6b2a2f2be7c6aef622addc36"
+  },
+  "checkIn": {
+    "$date": "2026-12-31T18:30:00.000Z"
+  },
+  "checkOut": {
+    "$date": "2027-01-03T18:30:00.000Z"
+  },
+  "guests": 3,
+  "nights": 3,
+  "basePrice": 12300,
+  "serviceFee": 1230,
+  "totalPrice": 13530,
+  "status": "cancelled",
+  "createdAt": {
+    "$date": "2026-12-25T05:36:01.526Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-25T05:40:34.549Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b2e24f6ffbf8fd1852d8b58"
+  },
+  "property": {
+    "$oid": "6b2a3156b956d5c4164d0b3d"
+  },
+  "user": {
+    "$oid": "6b2a2f2ce7c6aef622addc39"
+  },
+  "checkIn": {
+    "$date": "2026-12-29T18:30:00.000Z"
+  },
+  "checkOut": {
+    "$date": "2026-12-31T18:30:00.000Z"
+  },
+  "guests": 1,
+  "nights": 2,
+  "basePrice": 10200,
+  "serviceFee": 1020,
+  "totalPrice": 11220,
+  "status": "pending_payment",
+  "paymentStatus": "pending",
+  "paymentDeadline": {
+    "$date": "2026-12-29T18:29:59.999Z"
+  },
+  "paidAt": null,
+  "razorpayOrderId": null,
+  "razorpayPaymentId": null,
+  "createdAt": {
+    "$date": "2026-12-25T08:10:30.364Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-25T08:10:30.364Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b2e5f20d032a30e3ccf087d"
+  },
+  "property": {
+    "$oid": "6b2e5ec6d032a30e3ccf087c"
+  },
+  "user": {
+    "$oid": "6b2a2f2be7c6aef622addc36"
+  },
+  "checkIn": {
+    "$date": "2026-12-31T18:30:00.000Z"
+  },
+  "checkOut": {
+    "$date": "2027-01-04T18:30:00.000Z"
+  },
+  "guests": 2,
+  "nights": 4,
+  "basePrice": 4000,
+  "serviceFee": 400,
+  "totalPrice": 4400,
+  "status": "cancelled",
+  "paymentStatus": "pending",
+  "paymentDeadline": {
+    "$date": "2026-12-31T18:29:59.999Z"
+  },
+  "paidAt": null,
+  "razorpayOrderId": null,
+  "razorpayPaymentId": null,
+  "createdAt": {
+    "$date": "2026-12-25T12:18:40.664Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-25T12:23:10.538Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b2e9adf42112155a065d34e"
+  },
+  "property": {
+    "$oid": "6b2b7503162c2ba2353ee305"
+  },
+  "user": {
+    "$oid": "6b2a2f2be7c6aef622addc35"
+  },
+  "checkIn": {
+    "$date": "2026-12-31T18:30:00.000Z"
+  },
+  "checkOut": {
+    "$date": "2027-01-02T18:30:00.000Z"
+  },
+  "guests": 1,
+  "nights": 2,
+  "basePrice": 1384,
+  "serviceFee": 138,
+  "totalPrice": 1522,
+  "status": "pending_payment",
+  "paymentStatus": "pending",
+  "paymentDeadline": {
+    "$date": "2026-12-31T18:29:59.999Z"
+  },
+  "paidAt": null,
+  "razorpayOrderId": null,
+  "razorpayPaymentId": null,
+  "createdAt": {
+    "$date": "2026-12-25T16:33:35.746Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-25T16:33:35.746Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b2fa3355e07501df7323224"
+  },
+  "property": {
+    "$oid": "6b2a3162b956d5c4164d0b41"
+  },
+  "user": {
+    "$oid": "6b2a2f2be7c6aef622addc36"
+  },
+  "checkIn": {
+    "$date": "2026-12-31T18:30:00.000Z"
+  },
+  "checkOut": {
+    "$date": "2027-01-01T18:30:00.000Z"
+  },
+  "guests": 2,
+  "nights": 1,
+  "basePrice": 4100,
+  "serviceFee": 0,
+  "totalPrice": 4100,
+  "status": "pending_payment",
+  "paymentStatus": "pending",
+  "paymentDeadline": {
+    "$date": "2026-12-31T18:29:59.999Z"
+  },
+  "paidAt": null,
+  "razorpayOrderId": "order_UGemziyclxKmrU",
+  "razorpayPaymentId": null,
+  "createdAt": {
+    "$date": "2026-12-26T11:21:25.845Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-26T11:21:26.656Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b2fba4f514f4d87d8c2c60a"
+  },
+  "property": {
+    "$oid": "6b2a3153b956d5c4164d0b3c"
+  },
+  "user": {
+    "$oid": "6b2a2f2be7c6aef622addc36"
+  },
+  "checkIn": {
+    "$date": "2027-01-04T18:30:00.000Z"
+  },
+  "checkOut": {
+    "$date": "2027-02-06T18:30:00.000Z"
+  },
+  "guests": 2,
+  "nights": 33,
+  "basePrice": 221100,
+  "serviceFee": 0,
+  "totalPrice": 221100,
+  "status": "cancelled",
+  "paymentStatus": "pending",
+  "paymentDeadline": {
+    "$date": "2027-01-04T18:29:59.999Z"
+  },
+  "paidAt": null,
+  "razorpayOrderId": "order_UGgT7hykENhnva",
+  "razorpayPaymentId": null,
+  "createdAt": {
+    "$date": "2026-12-26T12:59:59.958Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-26T13:04:59.667Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b2fbb9b514f4d87d8c2c60d"
+  },
+  "property": {
+    "$oid": "6b2a313db956d5c4164d0b35"
+  },
+  "user": {
+    "$oid": "6b2a2f2be7c6aef622addc36"
+  },
+  "checkIn": {
+    "$date": "2027-01-04T18:30:00.000Z"
+  },
+  "checkOut": {
+    "$date": "2027-01-06T18:30:00.000Z"
+  },
+  "guests": 2,
+  "nights": 2,
+  "basePrice": 18000,
+  "serviceFee": 0,
+  "totalPrice": 18000,
+  "status": "pending_payment",
+  "paymentStatus": "pending",
+  "paymentDeadline": {
+    "$date": "2027-01-04T18:29:59.999Z"
+  },
+  "paidAt": null,
+  "razorpayOrderId": "order_UGgYwksoFPwcYb",
+  "razorpayPaymentId": null,
+  "createdAt": {
+    "$date": "2026-12-26T13:05:31.202Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-26T13:05:31.546Z"
+  },
+  "__v": 0
+}]

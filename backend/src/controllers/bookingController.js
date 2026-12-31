@@ -388,6 +388,37 @@ const verifyPayment = async (req, res) => {
     }
 }
 
+// Get Host Bookings
+const getHostBookings = async (req, res) => {
+    try {
+        // Find properties owned by logged-in host
+        const properties = await Property.find({
+            owner: req.user._id
+        }).select('_id')
+
+        const propertyIds = properties.map(property => property._id)
+
+        // Find bookings for host properties
+        const bookings = await Booking.find({
+            property: { $in: propertyIds }
+        })
+            .populate('property')
+            .populate('user', 'name email phone')
+            .sort({ createdAt: -1 })
+
+        res.status(200).json({
+            count: bookings.length,
+            bookings
+        })
+
+    } catch (error) {
+        res.status(500).json({
+            message: 'Failed to fetch host bookings',
+            error: error.message
+        })
+    }
+}
+
 // Get My Bookings
 const getMyBookings = async (req, res) => {
     try {
@@ -479,5 +510,6 @@ module.exports = {
     verifyPayment,
     createPaymentOrder,
     getMyBookings,
+    getHostBookings,
     cancelBooking
 }

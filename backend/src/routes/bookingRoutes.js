@@ -5,6 +5,7 @@ const {
     createPaymentOrder,
     verifyPayment,
     getMyBookings,
+    getHostBookings,
     cancelBooking
 } = require('../controllers/bookingController')
 
@@ -17,6 +18,6 @@ router.post('/create-order', protect, createPaymentOrder)
 router.get('/my-bookings', protect, getMyBookings)
 router.patch('/:id/cancel', protect, cancelBooking)
 router.post('/verify-payment', protect, verifyPayment)
-
+router.get('/host-bookings', protect, getHostBookings)
 
 module.exports = router

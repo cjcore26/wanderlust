@@ -11,6 +11,7 @@ import AddProperty from './pages/AddProperty'
 import MyListings from './pages/MyListings'
 import MyBookings from './pages/MyBookings'
 import Profile from './pages/Profile'
+import HostDashboard from './pages/HostDashboard'
 
 
 export default function App() {
@@ -38,6 +39,8 @@ export default function App() {
                 <Route path="/forgot-password" element={<Auth mode="forgot-password" />} />
 
                 <Route path="/profile/*" element={<Profile />} />
+
+                <Route path="/host/dashboard" element={<HostDashboard />} />
 
                 <Route
                     path="*"

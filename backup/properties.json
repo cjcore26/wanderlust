@@ -1,0 +1,1171 @@
+[{
+  "_id": {
+    "$oid": "6b2a3038b956d5c4164d0b24"
+  },
+  "location": "Munnar",
+  "title": "Cliffside Glass Villa",
+  "__v": 1,
+  "amenities": [
+    "Wi-Fi",
+    "Panoramic Mountain View",
+    "Private Swimming Pool",
+    "Floor-to-Ceiling Glass Windows",
+    "Fully Equipped Kitchen",
+    "Outdoor Dining Area",
+    "Jacuzzi"
+  ],
+  "bathrooms": 1,
+  "bedrooms": 2,
+  "beds": 2,
+  "category": "Amazing Views",
+  "createdAt": {
+    "$date": "2026-12-22T08:09:28.748Z"
+  },
+  "description": "Cliffside Glass Villa is a amazing views stay in Munnar, with space for 5 guests, a comfortable living area and a quiet spot to enjoy the surroundings.",
+  "guests": 5,
+  "images": [
+    "https://ik.imagekit.io/6c17rkzl2/wanderlust-properties/wanderlust-property-1.jpg"
+  ],
+  "numReviews": 1,
+  "owner": {
+    "$oid": "6b2a2f2be7c6aef622addc34"
+  },
+  "price": 8800,
+  "rating": 4,
+  "updatedAt": {
+    "$date": "2026-12-23T05:17:30.033Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2a304db956d5c4164d0b25"
+  },
+  "title": "Pinewood Cabin",
+  "location": "Manali",
+  "__v": 1,
+  "amenities": [
+    "Mountain View",
+    "Garden",
+    "Outdoor Seating Area",
+    "Refrigerator",
+    "Hot Water"
+  ],
+  "bathrooms": 1,
+  "bedrooms": 1,
+  "beds": 1,
+  "category": "Cabins",
+  "createdAt": {
+    "$date": "2026-12-22T08:09:49.873Z"
+  },
+  "description": "Pinewood Cabin is a cabins stay in Manali, with space for 3 guests, a comfortable living area and a quiet spot to enjoy the surroundings.",
+  "guests": 3,
+  "images": [
+    "https://ik.imagekit.io/6c17rkzl2/wanderlust-properties/wanderlust-property-2.jpg"
+  ],
+  "numReviews": 0,
+  "owner": {
+    "$oid": "6b2a2f2be7c6aef622addc35"
+  },
+  "price": 4200,
+  "rating": 4.8,
+  "updatedAt": {
+    "$date": "2026-12-22T09:05:25.464Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2a3060b956d5c4164d0b26"
+  },
+  "title": "Palm Shore House",
+  "location": "Gokarna",
+  "__v": 1,
+  "amenities": [
+    "Sea View",
+    "Swimming Pool",
+    "Hot Water",
+    "BBQ Grill",
+    "Refrigerator",
+    "Beach Access"
+  ],
+  "bathrooms": 3,
+  "bedrooms": 2,
+  "beds": 2,
+  "category": "Beachfront",
+  "createdAt": {
+    "$date": "2026-12-22T08:10:08.227Z"
+  },
+  "description": "Palm Shore House is a beachfront stay in Gokarna, with space for 4 guests, a comfortable living area and a quiet spot to enjoy the surroundings.",
+  "guests": 4,
+  "images": [
+    "https://ik.imagekit.io/6c17rkzl2/wanderlust-properties/wanderlust-property-3.jpg"
+  ],
+  "numReviews": 0,
+  "owner": {
+    "$oid": "6b2a2f2be7c6aef622addc36"
+  },
+  "price": 6100,
+  "rating": 4.7,
+  "updatedAt": {
+    "$date": "2026-12-22T08:43:32.329Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2a3075b956d5c4164d0b27"
+  },
+  "location": "Gulmarg",
+  "title": "Snowline Chalet",
+  "__v": 2,
+  "amenities": [
+    "Fully Equipped Kitchen",
+    "Smart TV",
+    "Jacuzzi",
+    "Luxury Bathroom",
+    "Hot Water",
+    "Wooden Fireplace",
+    "Refrigerator",
+    "Dry Wood",
+    "Outdoor Seating Area"
+  ],
+  "bathrooms": 1,
+  "bedrooms": 1,
+  "beds": 2,
+  "category": "Mountains",
+  "createdAt": {
+    "$date": "2026-12-22T08:10:29.723Z"
+  },
+  "description": "Snowline Chalet is a mountains stay in Gulmarg, with space for 4 guests, a comfortable living area and a quiet spot to enjoy the surroundings.",
+  "guests": 4,
+  "images": [
+    "https://ik.imagekit.io/6c17rkzl2/wanderlust-properties/wanderlust-property-4.jpg"
+  ],
+  "numReviews": 0,
+  "owner": {
+    "$oid": "6b2a2f2ce7c6aef622addc37"
+  },
+  "price": 6900,
+  "rating": 4.9,
+  "updatedAt": {
+    "$date": "2026-12-22T09:25:02.016Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2a3090b956d5c4164d0b28"
+  },
+  "location": "Ratnagiri",
+  "title": "Mango Grove Farmstay",
+  "__v": 1,
+  "amenities": [
+    "Village Experience",
+    "Mango Orchard View",
+    "Mango Picking Experience",
+    "Fruit Garden"
+  ],
+  "bathrooms": 1,
+  "bedrooms": 1,
+  "beds": 2,
+  "category": "Farms",
+  "createdAt": {
+    "$date": "2026-12-22T08:10:56.774Z"
+  },
+  "description": "Mango Grove Farmstay is a farms stay in Ratnagiri, with space for 4 guests, a comfortable living area and a quiet spot to enjoy the surroundings.",
+  "guests": 4,
+  "images": [
+    "https://ik.imagekit.io/6c17rkzl2/wanderlust-properties/wanderlust-property-5.jpg"
+  ],
+  "numReviews": 0,
+  "owner": {
+    "$oid": "6b2a2f2ce7c6aef622addc38"
+  },
+  "price": 3200,
+  "rating": 4.6,
+  "updatedAt": {
+    "$date": "2026-12-22T09:40:49.137Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2a30b2b956d5c4164d0b29"
+  },
+  "location": "Lonavala",
+  "title": "Blue Lagoon Villa",
+  "__v": 2,
+  "amenities": [
+    "Wi-Fi",
+    "Lake View",
+    "BBQ Grill",
+    "Smart TV",
+    "Outdoor Dining Area",
+    "Fully Equipped Kitchen",
+    "Private Balcony"
+  ],
+  "bathrooms": 2,
+  "bedrooms": 3,
+  "beds": 1,
+  "category": "Amazing Pools",
+  "createdAt": {
+    "$date": "2026-12-22T08:11:30.787Z"
+  },
+  "description": "Blue Lagoon Villa is a amazing pools stay in Lonavala, with space for 6 guests, a comfortable living area and a quiet spot to enjoy the surroundings.",
+  "guests": 6,
+  "images": [
+    "https://ik.imagekit.io/6c17rkzl2/wanderlust-properties/wanderlust-property-6.jpg"
+  ],
+  "numReviews": 0,
+  "owner": {
+    "$oid": "6b2a2f2ce7c6aef622addc39"
+  },
+  "price": 10500,
+  "rating": 4.8,
+  "updatedAt": {
+    "$date": "2026-12-22T08:34:23.954Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2a30f9b956d5c4164d0b2a"
+  },
+  "title": "Starfield Tents",
+  "location": "Spiti Valley",
+  "__v": 1,
+  "amenities": [
+    "Private Tent",
+    "Comfortable Sleeping Bags",
+    "BBQ Grill",
+    "Shared Bathroom",
+    "Breakfast Available"
+  ],
+  "bathrooms": 1,
+  "bedrooms": 1,
+  "beds": 1,
+  "category": "Camping",
+  "createdAt": {
+    "$date": "2026-12-22T08:12:41.813Z"
+  },
+  "description": "Starfield Tents is a camping stay in Spiti Valley, with space for 2 guests, a comfortable living area and a quiet spot to enjoy the surroundings.",
+  "guests": 2,
+  "images": [
+    "https://ik.imagekit.io/6c17rkzl2/wanderlust-properties/wanderlust-property-7.jpg"
+  ],
+  "numReviews": 0,
+  "owner": {
+    "$oid": "6b2a2f2be7c6aef622addc34"
+  },
+  "price": 1700,
+  "rating": 4.7,
+  "updatedAt": {
+    "$date": "2026-12-22T09:12:32.043Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2a3111b956d5c4164d0b2b"
+  },
+  "title": "The Little Loft",
+  "location": "Pune",
+  "__v": 1,
+  "amenities": [
+    "Wi-Fi",
+    "Washing Machine",
+    "Dining Area",
+    "Wardrobe",
+    "Comfortable Bed"
+  ],
+  "bathrooms": 1,
+  "bedrooms": 2,
+  "beds": 2,
+  "category": "Tiny Homes",
+  "createdAt": {
+    "$date": "2026-12-22T08:13:05.922Z"
+  },
+  "description": "The Little Loft is a tiny homes stay in Pune, with space for 4 guests, a comfortable living area and a quiet spot to enjoy the surroundings.",
+  "guests": 4,
+  "images": [
+    "https://ik.imagekit.io/6c17rkzl2/wanderlust-properties/wanderlust-property-8.jpg"
+  ],
+  "numReviews": 0,
+  "owner": {
+    "$oid": "6b2a2f2be7c6aef622addc35"
+  },
+  "price": 4100,
+  "rating": 4.5,
+  "updatedAt": {
+    "$date": "2026-12-22T09:03:51.018Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2a3116b956d5c4164d0b2c"
+  },
+  "title": "Mirror Lake Lodge",
+  "location": "Udaipur",
+  "__v": 1,
+  "amenities": [
+    "Wi-Fi",
+    "Fully Equipped Kitchen",
+    "Smart TV",
+    "Air Conditioning",
+    "Outside Seating"
+  ],
+  "bathrooms": 1,
+  "bedrooms": 2,
+  "beds": 1,
+  "category": "Lakefront",
+  "createdAt": {
+    "$date": "2026-12-22T08:13:10.290Z"
+  },
+  "description": "Mirror Lake Lodge is a lakefront stay in Udaipur, with space for 5 guests, a comfortable living area and a quiet spot to enjoy the surroundings.",
+  "guests": 5,
+  "images": [
+    "https://ik.imagekit.io/6c17rkzl2/wanderlust-properties/wanderlust-property-9.jpg"
+  ],
+  "numReviews": 0,
+  "owner": {
+    "$oid": "6b2a2f2be7c6aef622addc36"
+  },
+  "price": 7800,
+  "rating": 4.8,
+  "updatedAt": {
+    "$date": "2026-12-22T08:41:54.048Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2a311ab956d5c4164d0b2d"
+  },
+  "location": "Jaipur",
+  "title": "Amber Fort Haveli",
+  "__v": 1,
+  "amenities": [
+    "Fort View",
+    "Air Conditioning",
+    "Breakfast Available",
+    "Free Parking",
+    "Royal Heritage Interior",
+    "Outdoor Seating Area"
+  ],
+  "bathrooms": 1,
+  "bedrooms": 2,
+  "beds": 2,
+  "category": "Castles",
+  "createdAt": {
+    "$date": "2026-12-22T08:13:14.048Z"
+  },
+  "description": "Amber Fort Haveli is a castles stay in Jaipur, with space for 5 guests, a comfortable living area and a quiet spot to enjoy the surroundings.",
+  "guests": 5,
+  "images": [
+    "https://ik.imagekit.io/6c17rkzl2/wanderlust-properties/wanderlust-property-10.jpg"
+  ],
+  "numReviews": 0,
+  "owner": {
+    "$oid": "6b2a2f2ce7c6aef622addc37"
+  },
+  "price": 8500,
+  "rating": 4.9,
+  "updatedAt": {
+    "$date": "2026-12-22T09:22:49.544Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2a3120b956d5c4164d0b2e"
+  },
+  "title": "Tea Trail Bungalow",
+  "location": "Coorg",
+  "__v": 1,
+  "amenities": [
+    "Nature Walking Trails",
+    "Bonfire Area",
+    "Photography Spots",
+    "Picnic Area"
+  ],
+  "bathrooms": 1,
+  "bedrooms": 1,
+  "beds": 1,
+  "category": "Countryside",
+  "createdAt": {
+    "$date": "2026-12-22T08:13:20.131Z"
+  },
+  "description": "Tea Trail Bungalow is a countryside stay in Coorg, with space for 2 guests, a comfortable living area and a quiet spot to enjoy the surroundings.",
+  "guests": 2,
+  "images": [
+    "https://ik.imagekit.io/6c17rkzl2/wanderlust-properties/wanderlust-property-11.jpg"
+  ],
+  "numReviews": 0,
+  "owner": {
+    "$oid": "6b2a2f2ce7c6aef622addc38"
+  },
+  "price": 4400,
+  "rating": 4.7,
+  "updatedAt": {
+    "$date": "2026-12-22T09:39:23.062Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2a3125b956d5c4164d0b2f"
+  },
+  "location": "Goa",
+  "title": "Sunset Terrace Home",
+  "__v": 1,
+  "amenities": [
+    "Wi-Fi",
+    "Kitchen",
+    "Smart TV",
+    "Air Conditioning",
+    "Refrigerator"
+  ],
+  "bathrooms": 1,
+  "bedrooms": 2,
+  "beds": 3,
+  "category": "Trending",
+  "createdAt": {
+    "$date": "2026-12-22T08:13:25.794Z"
+  },
+  "description": "Sunset Terrace Home is a trending stay in Goa, with space for 5 guests, a comfortable living area and a quiet spot to enjoy the surroundings.",
+  "guests": 5,
+  "images": [
+    "https://ik.imagekit.io/6c17rkzl2/wanderlust-properties/wanderlust-property-12.jpg"
+  ],
+  "numReviews": 0,
+  "owner": {
+    "$oid": "6b2a2f2ce7c6aef622addc39"
+  },
+  "price": 7200,
+  "rating": 4.9,
+  "updatedAt": {
+    "$date": "2026-12-22T08:32:28.242Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2a3129b956d5c4164d0b30"
+  },
+  "title": "Valley Edge Retreat",
+  "location": "Mahabaleshwar",
+  "__v": 1,
+  "amenities": [
+    "Wi-Fi",
+    "Smart TV",
+    "Valley View",
+    "Swimming Pool",
+    "Private Balcony",
+    "Air Conditioning"
+  ],
+  "bathrooms": 1,
+  "bedrooms": 2,
+  "beds": 2,
+  "category": "Amazing Views",
+  "createdAt": {
+    "$date": "2026-12-22T08:13:29.812Z"
+  },
+  "description": "Valley Edge Retreat is a amazing views stay in Mahabaleshwar, with space for 4 guests, a comfortable living area and a quiet spot to enjoy the surroundings.",
+  "guests": 4,
+  "images": [
+    "https://ik.imagekit.io/6c17rkzl2/wanderlust-properties/wanderlust-property-13.jpg"
+  ],
+  "numReviews": 0,
+  "owner": {
+    "$oid": "6b2a2f2be7c6aef622addc34"
+  },
+  "price": 5600,
+  "rating": 4.6,
+  "updatedAt": {
+    "$date": "2026-12-22T09:10:55.630Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2a312db956d5c4164d0b31"
+  },
+  "location": "Kasol",
+  "title": "Cedar Hollow",
+  "__v": 1,
+  "amenities": [
+    "Refrigerator",
+    "Dry wood",
+    "Fully Equipped Kitchen",
+    "Bonfire Area",
+    "Comfortable Bedrooms",
+    "Mountain View",
+    "Outdoor Seating Area"
+  ],
+  "bathrooms": 2,
+  "bedrooms": 3,
+  "beds": 4,
+  "category": "Cabins",
+  "createdAt": {
+    "$date": "2026-12-22T08:13:33.868Z"
+  },
+  "description": "Cedar Hollow is a cabins stay in Kasol, with space for 4 guests, a comfortable living area and a quiet spot to enjoy the surroundings.",
+  "guests": 4,
+  "images": [
+    "https://ik.imagekit.io/6c17rkzl2/wanderlust-properties/wanderlust-property-14.jpg"
+  ],
+  "numReviews": 0,
+  "owner": {
+    "$oid": "6b2a2f2be7c6aef622addc35"
+  },
+  "price": 5650,
+  "rating": 4.5,
+  "updatedAt": {
+    "$date": "2026-12-22T09:02:27.815Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2a3133b956d5c4164d0b32"
+  },
+  "title": "Coral Cottage",
+  "location": "Havelock Island",
+  "__v": 1,
+  "amenities": [
+    "Air Conditioning",
+    "Sea View",
+    "Hot Water",
+    "Outdoor Shower",
+    "Outdoor Dining Area"
+  ],
+  "bathrooms": 1,
+  "bedrooms": 1,
+  "beds": 1,
+  "category": "Beachfront",
+  "createdAt": {
+    "$date": "2026-12-22T08:13:39.420Z"
+  },
+  "description": "Coral Cottage is a beachfront stay in Havelock Island, with space for 2 guests, a comfortable living area and a quiet spot to enjoy the surroundings.",
+  "guests": 2,
+  "images": [
+    "https://ik.imagekit.io/6c17rkzl2/wanderlust-properties/wanderlust-property-15.jpg"
+  ],
+  "numReviews": 0,
+  "owner": {
+    "$oid": "6b2a2f2be7c6aef622addc36"
+  },
+  "price": 5200,
+  "rating": 4.9,
+  "updatedAt": {
+    "$date": "2026-12-22T08:40:43.984Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2a3136b956d5c4164d0b33"
+  },
+  "location": "Darjeeling",
+  "title": "Cloud Nine Homestay",
+  "__v": 1,
+  "amenities": [
+    "Wi-Fi",
+    "Mountain View",
+    "Outdoor Seating Area",
+    "Dining Area",
+    "Smart TV",
+    "Private Balcony",
+    "Comfortable Beds",
+    "Hot Water"
+  ],
+  "bathrooms": 1,
+  "bedrooms": 3,
+  "beds": 3,
+  "category": "Mountains",
+  "createdAt": {
+    "$date": "2026-12-22T08:13:42.941Z"
+  },
+  "description": "Cloud Nine Homestay is a mountains stay in Darjeeling, with space for 6 guests, a comfortable living area and a quiet spot to enjoy the surroundings.",
+  "guests": 6,
+  "images": [
+    "https://ik.imagekit.io/6c17rkzl2/wanderlust-properties/wanderlust-property-16.jpg"
+  ],
+  "numReviews": 0,
+  "owner": {
+    "$oid": "6b2a2f2ce7c6aef622addc37"
+  },
+  "price": 9900,
+  "rating": 4.7,
+  "updatedAt": {
+    "$date": "2026-12-22T09:21:02.977Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2a313ab956d5c4164d0b34"
+  },
+  "title": "Vineyard Cottage",
+  "location": "Nashik",
+  "__v": 1,
+  "amenities": [
+    "Vineyard View",
+    "Refrigerator",
+    "Outdoor Dining Area",
+    "Outdoor Dining Area"
+  ],
+  "bathrooms": 1,
+  "bedrooms": 1,
+  "beds": 1,
+  "category": "Farms",
+  "createdAt": {
+    "$date": "2026-12-22T08:13:46.261Z"
+  },
+  "description": "Vineyard Cottage is a farms stay in Nashik, with space for 3 guests, a comfortable living area and a quiet spot to enjoy the surroundings.",
+  "guests": 3,
+  "images": [
+    "https://ik.imagekit.io/6c17rkzl2/wanderlust-properties/wanderlust-property-17.jpg"
+  ],
+  "numReviews": 0,
+  "owner": {
+    "$oid": "6b2a2f2ce7c6aef622addc38"
+  },
+  "price": 4800,
+  "rating": 4.6,
+  "updatedAt": {
+    "$date": "2026-12-22T09:38:06.050Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2a313db956d5c4164d0b35"
+  },
+  "title": "Courtyard Pool House",
+  "location": "Alibaug",
+  "__v": 1,
+  "amenities": [
+    "Wi-Fi",
+    "Kitchen",
+    "Refrigerator",
+    "BBQ Grill",
+    "Smart TV",
+    "Washing Machine",
+    "Outside Seating"
+  ],
+  "bathrooms": 2,
+  "bedrooms": 2,
+  "beds": 3,
+  "category": "Amazing Pools",
+  "createdAt": {
+    "$date": "2026-12-22T08:13:49.822Z"
+  },
+  "description": "Courtyard Pool House is a amazing pools stay in Alibaug, with space for 6 guests, a comfortable living area and a quiet spot to enjoy the surroundings.",
+  "guests": 6,
+  "images": [
+    "https://ik.imagekit.io/6c17rkzl2/wanderlust-properties/wanderlust-property-18.jpg"
+  ],
+  "numReviews": 0,
+  "owner": {
+    "$oid": "6b2a2f2ce7c6aef622addc39"
+  },
+  "price": 9000,
+  "rating": 4.7,
+  "updatedAt": {
+    "$date": "2026-12-22T08:31:30.022Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2a3141b956d5c4164d0b36"
+  },
+  "location": "Jaisalmer",
+  "title": "Dune Camp",
+  "__v": 1,
+  "amenities": [
+    "Private Tent",
+    "BBQ Grill",
+    "Dining Area",
+    "Breakfast Available",
+    "Comfortable Beds"
+  ],
+  "bathrooms": 1,
+  "bedrooms": 1,
+  "beds": 1,
+  "category": "Camping",
+  "createdAt": {
+    "$date": "2026-12-22T08:13:53.020Z"
+  },
+  "description": "Dune Camp is a camping stay in Jaisalmer, with space for 2 guests, a comfortable living area and a quiet spot to enjoy the surroundings.",
+  "guests": 2,
+  "images": [
+    "https://ik.imagekit.io/6c17rkzl2/wanderlust-properties/wanderlust-property-19.jpg"
+  ],
+  "numReviews": 0,
+  "owner": {
+    "$oid": "6b2a2f2be7c6aef622addc34"
+  },
+  "price": 2000,
+  "rating": 4.6,
+  "updatedAt": {
+    "$date": "2026-12-22T09:09:31.522Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2a3144b956d5c4164d0b37"
+  },
+  "title": "Bamboo Pod",
+  "location": "Wayanad",
+  "__v": 1,
+  "amenities": [
+    "Refrigerator",
+    "Mountain View",
+    "Hot Water",
+    "Attached Bathroom",
+    "Kitchenette",
+    "Outdoor Seating Area"
+  ],
+  "bathrooms": 1,
+  "bedrooms": 1,
+  "beds": 1,
+  "category": "Tiny Homes",
+  "createdAt": {
+    "$date": "2026-12-22T08:13:56.382Z"
+  },
+  "description": "Bamboo Pod is a tiny homes stay in Wayanad, with space for 2 guests, a comfortable living area and a quiet spot to enjoy the surroundings.",
+  "guests": 2,
+  "images": [
+    "https://ik.imagekit.io/6c17rkzl2/wanderlust-properties/wanderlust-property-20.jpg"
+  ],
+  "numReviews": 0,
+  "owner": {
+    "$oid": "6b2a2f2be7c6aef622addc35"
+  },
+  "price": 3600,
+  "rating": 4.4,
+  "updatedAt": {
+    "$date": "2026-12-22T09:00:29.216Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2a3147b956d5c4164d0b38"
+  },
+  "location": "Alleppey",
+  "title": "Houseboat Serenity",
+  "__v": 1,
+  "amenities": [
+    "Boat Deck Seating",
+    "Fresh Breakfast",
+    "Refrigerator",
+    "Hot Water"
+  ],
+  "bathrooms": 1,
+  "bedrooms": 1,
+  "beds": 1,
+  "category": "Lakefront",
+  "createdAt": {
+    "$date": "2026-12-22T08:13:59.136Z"
+  },
+  "description": "Houseboat Serenity is a lakefront stay in Alleppey, with space for 2 guests, a comfortable living area and a quiet spot to enjoy the surroundings.",
+  "guests": 2,
+  "images": [
+    "https://ik.imagekit.io/6c17rkzl2/wanderlust-properties/wanderlust-property-21.jpg"
+  ],
+  "numReviews": 0,
+  "owner": {
+    "$oid": "6b2a2f2be7c6aef622addc36"
+  },
+  "price": 7300,
+  "rating": 4.8,
+  "updatedAt": {
+    "$date": "2026-12-22T08:38:29.160Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2a3149b956d5c4164d0b39"
+  },
+  "title": "Hilltop Palace Suite",
+  "location": "Kumbhalgarh",
+  "__v": 1,
+  "amenities": [
+    "Panoramic Hill View",
+    "Refrigerator",
+    "Air Conditioning",
+    "Fully Equipped Kitchen",
+    "Outdoor Seating Area"
+  ],
+  "bathrooms": 1,
+  "bedrooms": 2,
+  "beds": 2,
+  "category": "Castles",
+  "createdAt": {
+    "$date": "2026-12-22T08:14:01.913Z"
+  },
+  "description": "Hilltop Palace Suite is a castles stay in Kumbhalgarh, with space for 4 guests, a comfortable living area and a quiet spot to enjoy the surroundings.",
+  "guests": 4,
+  "images": [
+    "https://ik.imagekit.io/6c17rkzl2/wanderlust-properties/wanderlust-property-22.jpg"
+  ],
+  "numReviews": 0,
+  "owner": {
+    "$oid": "6b2a2f2ce7c6aef622addc37"
+  },
+  "price": 7200,
+  "rating": 4.8,
+  "updatedAt": {
+    "$date": "2026-12-22T09:19:02.613Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2a314cb956d5c4164d0b3a"
+  },
+  "location": "Hampi",
+  "title": "Paddy View House",
+  "__v": 1,
+  "amenities": [
+    "Paddy Field View",
+    "Refrigerator",
+    "Air Conditioning",
+    "Comfortable Bedroom",
+    "Washing Machine"
+  ],
+  "bathrooms": 1,
+  "bedrooms": 1,
+  "beds": 2,
+  "category": "Countryside",
+  "createdAt": {
+    "$date": "2026-12-22T08:14:04.863Z"
+  },
+  "description": "Paddy View House is a countryside stay in Hampi, with space for 4 guests, a comfortable living area and a quiet spot to enjoy the surroundings.",
+  "guests": 4,
+  "images": [
+    "https://ik.imagekit.io/6c17rkzl2/wanderlust-properties/wanderlust-property-23.jpg"
+  ],
+  "numReviews": 0,
+  "owner": {
+    "$oid": "6b2a2f2ce7c6aef622addc38"
+  },
+  "price": 2500,
+  "rating": 4.6,
+  "updatedAt": {
+    "$date": "2026-12-22T09:35:53.967Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2a3150b956d5c4164d0b3b"
+  },
+  "title": "Old Quarter Studio",
+  "location": "Puducherry",
+  "__v": 1,
+  "amenities": [
+    "Wi-Fi",
+    "Kitchen",
+    "Air Conditioning",
+    "TV",
+    "Free Parking"
+  ],
+  "bathrooms": 1,
+  "bedrooms": 1,
+  "beds": 1,
+  "category": "Trending",
+  "createdAt": {
+    "$date": "2026-12-22T08:14:08.234Z"
+  },
+  "description": "Old Quarter Studio is a trending stay in Puducherry, with space for 4 guests, a comfortable living area and a quiet spot to enjoy the surroundings.",
+  "guests": 4,
+  "images": [
+    "https://ik.imagekit.io/6c17rkzl2/wanderlust-properties/wanderlust-property-24.jpg"
+  ],
+  "numReviews": 0,
+  "owner": {
+    "$oid": "6b2a2f2ce7c6aef622addc39"
+  },
+  "price": 3400,
+  "rating": 4.7,
+  "updatedAt": {
+    "$date": "2026-12-22T08:29:39.482Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2a3153b956d5c4164d0b3c"
+  },
+  "location": "Shimla",
+  "title": "Ridge Line Villa",
+  "__v": 1,
+  "amenities": [
+    "Wi-Fi",
+    "Fully Equipped Kitchen",
+    "Free Parking",
+    "Outdoor Seating Area",
+    "Breakfast Available",
+    "Refrigerator"
+  ],
+  "bathrooms": 1,
+  "bedrooms": 2,
+  "beds": 2,
+  "category": "Amazing Views",
+  "createdAt": {
+    "$date": "2026-12-22T08:14:11.267Z"
+  },
+  "description": "Ridge Line Villa is a amazing views stay in Shimla, with space for 4 guests, a comfortable living area and a quiet spot to enjoy the surroundings.",
+  "guests": 4,
+  "images": [
+    "https://ik.imagekit.io/6c17rkzl2/wanderlust-properties/wanderlust-property-25.jpg"
+  ],
+  "numReviews": 0,
+  "owner": {
+    "$oid": "6b2a2f2be7c6aef622addc34"
+  },
+  "price": 6700,
+  "rating": 4.8,
+  "updatedAt": {
+    "$date": "2026-12-22T09:07:35.449Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2a3156b956d5c4164d0b3d"
+  },
+  "title": "Forest Whisper Cabin",
+  "location": "Ooty",
+  "__v": 1,
+  "amenities": [
+    "Wi-Fi",
+    "Refrigerator",
+    "Hot Water",
+    "Fully Equipped Kitchen",
+    "Dry wood",
+    "Outside Seating"
+  ],
+  "bathrooms": 1,
+  "bedrooms": 1,
+  "beds": 2,
+  "category": "Cabins",
+  "createdAt": {
+    "$date": "2026-12-22T08:14:14.412Z"
+  },
+  "description": "Forest Whisper Cabin is a cabins stay in Ooty, with space for 4 guests, a comfortable living area and a quiet spot to enjoy the surroundings.",
+  "guests": 4,
+  "images": [
+    "https://ik.imagekit.io/6c17rkzl2/wanderlust-properties/wanderlust-property-26.jpg"
+  ],
+  "numReviews": 0,
+  "owner": {
+    "$oid": "6b2a2f2be7c6aef622addc35"
+  },
+  "price": 5100,
+  "rating": 4.6,
+  "updatedAt": {
+    "$date": "2026-12-22T08:57:58.575Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2a3159b956d5c4164d0b3e"
+  },
+  "location": "Varkala",
+  "title": "Fisherman's Veranda",
+  "__v": 1,
+  "amenities": [
+    "Smart TV",
+    "Outdoor Dining Area",
+    "Air Conditioning",
+    "Refrigerator",
+    "Fully Equipped Kitchen"
+  ],
+  "bathrooms": 1,
+  "bedrooms": 1,
+  "beds": 2,
+  "category": "Beachfront",
+  "createdAt": {
+    "$date": "2026-12-22T08:14:17.823Z"
+  },
+  "description": "Fisherman's Veranda is a beachfront stay in Varkala, with space for 4 guests, a comfortable living area and a quiet spot to enjoy the surroundings.",
+  "guests": 4,
+  "images": [
+    "https://ik.imagekit.io/6c17rkzl2/wanderlust-properties/wanderlust-property-27.jpg"
+  ],
+  "numReviews": 0,
+  "owner": {
+    "$oid": "6b2a2f2be7c6aef622addc36"
+  },
+  "price": 3800,
+  "rating": 4.5,
+  "updatedAt": {
+    "$date": "2026-12-22T08:36:24.884Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2a315cb956d5c4164d0b3f"
+  },
+  "title": "Monastery View Rooms",
+  "location": "Leh",
+  "__v": 1,
+  "amenities": [
+    "Wi-Fi",
+    "Monastery View",
+    "Comfortable Beds",
+    "Private Balcony",
+    "Attached Bathroom",
+    "Breakfast Available",
+    "Outdoor Seating Area"
+  ],
+  "bathrooms": 1,
+  "bedrooms": 2,
+  "beds": 2,
+  "category": "Mountains",
+  "createdAt": {
+    "$date": "2026-12-22T08:14:20.767Z"
+  },
+  "description": "Monastery View Rooms is a mountains stay in Leh, with space for 4 guests, a comfortable living area and a quiet spot to enjoy the surroundings.",
+  "guests": 4,
+  "images": [
+    "https://ik.imagekit.io/6c17rkzl2/wanderlust-properties/wanderlust-property-28.jpg"
+  ],
+  "numReviews": 0,
+  "owner": {
+    "$oid": "6b2a2f2ce7c6aef622addc37"
+  },
+  "price": 5400,
+  "rating": 4.8,
+  "updatedAt": {
+    "$date": "2026-12-22T09:16:49.538Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2a315fb956d5c4164d0b40"
+  },
+  "location": "Nainital",
+  "title": "Lakeside A-Frame",
+  "__v": 1,
+  "amenities": [
+    "Wi-Fi",
+    "Smart TV",
+    "Refrigerator",
+    "Hot Water",
+    "Jacuzzi",
+    "Outdoor Seating Area",
+    "Amazing view"
+  ],
+  "bathrooms": 1,
+  "bedrooms": 1,
+  "beds": 1,
+  "category": "Lakefront",
+  "createdAt": {
+    "$date": "2026-12-22T08:14:23.470Z"
+  },
+  "description": "Lakeside A-Frame is a lakefront stay in Nainital, with space for 2 guests, a comfortable living area and a quiet spot to enjoy the surroundings.",
+  "guests": 2,
+  "images": [
+    "https://ik.imagekit.io/6c17rkzl2/wanderlust-properties/wanderlust-property-29.jpg"
+  ],
+  "numReviews": 0,
+  "owner": {
+    "$oid": "6b2a2f2ce7c6aef622addc38"
+  },
+  "price": 3900,
+  "rating": 4.7,
+  "updatedAt": {
+    "$date": "2026-12-22T09:34:40.993Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2a3162b956d5c4164d0b41"
+  },
+  "title": "Orchard Stone House",
+  "location": "Mukteshwar",
+  "__v": 1,
+  "amenities": [
+    "Wi-Fi",
+    "Kitchen",
+    "Air Conditioning",
+    "Garden",
+    "Refrigertor"
+  ],
+  "bathrooms": 1,
+  "bedrooms": 2,
+  "beds": 2,
+  "category": "Countryside",
+  "createdAt": {
+    "$date": "2026-12-22T08:14:26.060Z"
+  },
+  "description": "Orchard Stone House is a countryside stay in Mukteshwar, with space for 4 guests, a comfortable living area and a quiet spot to enjoy the surroundings.",
+  "guests": 4,
+  "images": [
+    "https://ik.imagekit.io/6c17rkzl2/wanderlust-properties/wanderlust-property-30.jpg"
+  ],
+  "numReviews": 0,
+  "owner": {
+    "$oid": "6b2a2f2ce7c6aef622addc39"
+  },
+  "price": 4100,
+  "rating": 4.9,
+  "updatedAt": {
+    "$date": "2026-12-22T08:28:32.351Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2b7503162c2ba2353ee305"
+  },
+  "title": "boys hostel-d",
+  "description": "sdfghjk dfghjkl",
+  "location": "baramati,pencil chowk",
+  "price": 692,
+  "images": [
+    "https://ik.imagekit.io/6c17rkzl2/wanderlust-properties/virat_k_b84hfD_N9.jpg"
+  ],
+  "category": "Trending",
+  "guests": 1,
+  "bedrooms": 1,
+  "beds": 1,
+  "bathrooms": 1,
+  "amenities": [
+    "wifi"
+  ],
+  "rating": 0,
+  "numReviews": 0,
+  "owner": {
+    "$oid": "6b2a2f2be7c6aef622addc36"
+  },
+  "createdAt": {
+    "$date": "2026-12-23T07:15:15.053Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-23T07:15:15.053Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b2e5ec6d032a30e3ccf087c"
+  },
+  "title": "2-bhk flat",
+  "description": "this is 2bhk flat for friends and family ",
+  "location": "baramati,subhadra mall back side",
+  "price": 1000,
+  "images": [
+    "https://ik.imagekit.io/6c17rkzl2/wanderlust-properties/room2_P5KMF2g_w.jpg",
+    "https://ik.imagekit.io/6c17rkzl2/wanderlust-properties/room1_jVMK8MsLPt.jpeg"
+  ],
+  "category": "Trending",
+  "guests": 4,
+  "bedrooms": 1,
+  "beds": 1,
+  "bathrooms": 1,
+  "amenities": [
+    "wifi",
+    "beds"
+  ],
+  "rating": 0,
+  "numReviews": 0,
+  "isArchived": true,
+  "archivedAt": {
+    "$date": "2026-12-25T12:24:04.340Z"
+  },
+  "owner": {
+    "$oid": "6b2e5d6ad032a30e3ccf087b"
+  },
+  "createdAt": {
+    "$date": "2026-12-25T12:17:10.865Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-25T12:24:04.341Z"
+  },
+  "__v": 0
+}]

@@ -1,0 +1,286 @@
+[{
+  "_id": {
+    "$oid": "6b2e00002fd45f084836ac85"
+  },
+  "recipient": {
+    "$oid": "6b2ba28b64c948afcdd0f89e"
+  },
+  "type": "booking_confirmed",
+  "title": "Booking Confirmed!",
+  "message": "Your booking for Forest Whisper Cabin has been confirmed.",
+  "booking": {
+    "$oid": "6b2e00002fd45f084836ac84"
+  },
+  "isRead": true,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-12-25T05:32:48.892Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-25T05:33:55.899Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2e00002fd45f084836ac86"
+  },
+  "recipient": {
+    "$oid": "6b2a2f2be7c6aef622addc35"
+  },
+  "type": "booking_received",
+  "title": "New Booking Received!",
+  "message": "A guest has booked your property: Forest Whisper Cabin.",
+  "booking": {
+    "$oid": "6b2e00002fd45f084836ac84"
+  },
+  "isRead": true,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-12-25T05:32:48.892Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-25T15:56:51.579Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2e00c12fd45f084836ac88"
+  },
+  "recipient": {
+    "$oid": "6b2a2f2be7c6aef622addc36"
+  },
+  "type": "booking_confirmed",
+  "title": "Booking Confirmed!",
+  "message": "Your booking for Orchard Stone House has been confirmed.",
+  "booking": {
+    "$oid": "6b2e00c12fd45f084836ac87"
+  },
+  "isRead": true,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-12-25T05:36:01.533Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-25T05:37:14.534Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2e00c12fd45f084836ac89"
+  },
+  "recipient": {
+    "$oid": "6b2a2f2ce7c6aef622addc39"
+  },
+  "type": "booking_received",
+  "title": "New Booking Received!",
+  "message": "A guest has booked your property: Orchard Stone House.",
+  "booking": {
+    "$oid": "6b2e00c12fd45f084836ac87"
+  },
+  "isRead": true,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-12-25T05:36:01.533Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-25T05:36:42.093Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2e01d22fd45f084836ac8a"
+  },
+  "recipient": {
+    "$oid": "6b2a2f2ce7c6aef622addc39"
+  },
+  "type": "booking_cancelled",
+  "title": "Booking Cancelled",
+  "message": "A guest has cancelled their booking for Orchard Stone House.",
+  "booking": {
+    "$oid": "6b2e00c12fd45f084836ac87"
+  },
+  "isRead": true,
+  "createdAt": {
+    "$date": "2026-12-25T05:40:34.557Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-25T05:41:01.240Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b2e24f6ffbf8fd1852d8b59"
+  },
+  "recipient": {
+    "$oid": "6b2a2f2be7c6aef622addc35"
+  },
+  "type": "booking_received",
+  "title": "New Booking Received!",
+  "message": "A new booking for Forest Whisper Cabin is awaiting payment.",
+  "booking": {
+    "$oid": "6b2e24f6ffbf8fd1852d8b58"
+  },
+  "isRead": true,
+  "createdAt": {
+    "$date": "2026-12-25T08:10:30.381Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-25T15:56:57.232Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b2e5f20d032a30e3ccf087e"
+  },
+  "recipient": {
+    "$oid": "6b2e5d6ad032a30e3ccf087b"
+  },
+  "type": "booking_received",
+  "title": "New Booking Received!",
+  "message": "A new booking for 2-bhk flat is awaiting payment.",
+  "booking": {
+    "$oid": "6b2e5f20d032a30e3ccf087d"
+  },
+  "isRead": true,
+  "createdAt": {
+    "$date": "2026-12-25T12:18:40.666Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-25T12:19:44.326Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b2e602ed032a30e3ccf087f"
+  },
+  "recipient": {
+    "$oid": "6b2e5d6ad032a30e3ccf087b"
+  },
+  "type": "booking_cancelled",
+  "title": "Booking Cancelled",
+  "message": "A guest has cancelled their booking for 2-bhk flat.",
+  "booking": {
+    "$oid": "6b2e5f20d032a30e3ccf087d"
+  },
+  "isRead": true,
+  "createdAt": {
+    "$date": "2026-12-25T12:23:10.544Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-25T12:23:38.590Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b2e9adf42112155a065d34f"
+  },
+  "recipient": {
+    "$oid": "6b2a2f2be7c6aef622addc36"
+  },
+  "type": "booking_received",
+  "title": "New Booking Received!",
+  "message": "A new booking for boys hostel-d is awaiting payment.",
+  "booking": {
+    "$oid": "6b2e9adf42112155a065d34e"
+  },
+  "isRead": true,
+  "createdAt": {
+    "$date": "2026-12-25T16:33:35.773Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-25T16:36:31.508Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b2fa3355e07501df7323225"
+  },
+  "recipient": {
+    "$oid": "6b2a2f2ce7c6aef622addc39"
+  },
+  "type": "booking_received",
+  "title": "New Booking Received!",
+  "message": "A new booking for Orchard Stone House is awaiting payment.",
+  "booking": {
+    "$oid": "6b2fa3355e07501df7323224"
+  },
+  "isRead": false,
+  "createdAt": {
+    "$date": "2026-12-26T11:21:25.874Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-26T11:21:25.874Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b2fba4f514f4d87d8c2c60b"
+  },
+  "recipient": {
+    "$oid": "6b2a2f2be7c6aef622addc34"
+  },
+  "type": "booking_received",
+  "title": "New Booking Received!",
+  "message": "A new booking for Ridge Line Villa is awaiting payment.",
+  "booking": {
+    "$oid": "6b2fba4f514f4d87d8c2c60a"
+  },
+  "isRead": false,
+  "createdAt": {
+    "$date": "2026-12-26T12:59:59.989Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-26T12:59:59.989Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b2fbb7b514f4d87d8c2c60c"
+  },
+  "recipient": {
+    "$oid": "6b2a2f2be7c6aef622addc34"
+  },
+  "type": "booking_cancelled",
+  "title": "Booking Cancelled",
+  "message": "A guest has cancelled their booking for Ridge Line Villa.",
+  "booking": {
+    "$oid": "6b2fba4f514f4d87d8c2c60a"
+  },
+  "isRead": false,
+  "createdAt": {
+    "$date": "2026-12-26T13:04:59.703Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-26T13:04:59.703Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b2fbb9b514f4d87d8c2c60e"
+  },
+  "recipient": {
+    "$oid": "6b2a2f2ce7c6aef622addc39"
+  },
+  "type": "booking_received",
+  "title": "New Booking Received!",
+  "message": "A new booking for Courtyard Pool House is awaiting payment.",
+  "booking": {
+    "$oid": "6b2fbb9b514f4d87d8c2c60d"
+  },
+  "isRead": false,
+  "createdAt": {
+    "$date": "2026-12-26T13:05:31.205Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-26T13:05:31.205Z"
+  },
+  "__v": 0
+}]

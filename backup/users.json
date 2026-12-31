@@ -1,0 +1,150 @@
+[{
+  "_id": {
+    "$oid": "6b2a2f2be7c6aef622addc34"
+  },
+  "name": "Vihaan Deshmukh",
+  "email": "vihaan@gmail.com",
+  "password": "$2b$10$K4su0RUtwN8lbnn1zK2Sn.Me9KO0Nol0eH1ywKPmKHrp.2S4ikENK",
+  "phone": "7058618536",
+  "createdAt": {
+    "$date": "2026-12-22T08:04:59.816Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-23T10:26:05.574Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b2a2f2be7c6aef622addc35"
+  },
+  "name": "Siddharth Khanna",
+  "email": "siddharth@gmail.com",
+  "password": "$2b$10$CGjuRJNNBfu0TJtnlAbimONmrtB4LJT6x4OEzXuK4/8VmXZosiFC2",
+  "phone": "",
+  "createdAt": {
+    "$date": "2026-12-22T08:04:59.883Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-22T08:04:59.883Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b2a2f2be7c6aef622addc36"
+  },
+  "name": "Arun Kapoor",
+  "email": "arun@gmail.com",
+  "password": "$2b$10$nEIDvrTsF7NDJjLW14Hl4uxw5PgDMy274HALH9wJAUVRoRMRfuD6O",
+  "phone": "",
+  "createdAt": {
+    "$date": "2026-12-22T08:04:59.947Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-25T11:42:54.952Z"
+  },
+  "__v": 0,
+  "deactivatedAt": null,
+  "isActive": true,
+  "resetOtpAttempts": 0
+},
+{
+  "_id": {
+    "$oid": "6b2a2f2ce7c6aef622addc37"
+  },
+  "name": "Rohan Malhotra",
+  "email": "rohan@gmail.com",
+  "password": "$2b$10$9YPfsBT15co5ozftLpqpmu3j1RbFmSH1jGWeSTdZ0jtD1dBheWnC6",
+  "phone": "",
+  "createdAt": {
+    "$date": "2026-12-22T08:05:00.017Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-22T08:05:00.017Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b2a2f2ce7c6aef622addc38"
+  },
+  "name": "Karan Mehta",
+  "email": "karan@gmail.com",
+  "password": "$2b$10$1Aqo7581wwFacKPbPuX6u.FINF6.3qQyq43vCn8jHENECPkcxt6.m",
+  "phone": "",
+  "createdAt": {
+    "$date": "2026-12-22T08:05:00.085Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-22T08:05:00.085Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b2a2f2ce7c6aef622addc39"
+  },
+  "name": "Aditya Kulkarni",
+  "email": "aditya@gmail.com",
+  "password": "$2b$10$fDddB.HmsB5AbqxqjeoT4e/YVU5T8tviL7x82mK/q8zfYe3YVRkPa",
+  "phone": "",
+  "createdAt": {
+    "$date": "2026-12-22T08:05:00.151Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-22T08:05:00.151Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b2ba28b64c948afcdd0f89e"
+  },
+  "name": "chaitanya jadhav",
+  "email": "chaaitud222@gmail.com",
+  "password": "$2b$12$VxT20jRcffHzG0JNrTMmBOxGVPvHJ8UwhaYgJmUCnPZVKPm91Yt6e",
+  "phone": "",
+  "resetOtpHash": null,
+  "resetOtpExpires": null,
+  "resetOtpAttempts": 0,
+  "resetOtpLastSent": {
+    "$date": "2026-12-25T08:12:02.113Z"
+  },
+  "resetVerifiedUntil": {
+    "$date": "2026-12-25T08:22:45.407Z"
+  },
+  "createdAt": {
+    "$date": "2026-12-23T10:29:31.200Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-25T08:12:45.408Z"
+  },
+  "__v": 0,
+  "isActive": true
+},
+{
+  "_id": {
+    "$oid": "6b2e5d6ad032a30e3ccf087b"
+  },
+  "name": "Deleted User",
+  "email": "deleted-6b2e5d6ad032a30e3ccf087b@deleted.invalid",
+  "password": "$2b$12$uaVTTYlJ.fOd4h6tYt9Rx.g.uGg.26zi1M34xAurCDFofSENvQMrS",
+  "phone": "",
+  "isActive": false,
+  "deactivatedAt": {
+    "$date": "2026-12-25T12:24:04.336Z"
+  },
+  "resetOtpHash": null,
+  "resetOtpExpires": null,
+  "resetOtpAttempts": 0,
+  "resetOtpLastSent": null,
+  "resetVerifiedUntil": null,
+  "createdAt": {
+    "$date": "2026-12-25T12:11:22.579Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-25T12:24:04.337Z"
+  },
+  "__v": 0
+}]

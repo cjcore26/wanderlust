@@ -1,0 +1,69 @@
+[{
+  "_id": {
+    "$oid": "6b2b5985b376a9afec5d388d"
+  },
+  "user": {
+    "$oid": "6b2a2f2ce7c6aef622addc38"
+  },
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-12-23T05:17:57.332Z"
+  },
+  "properties": [
+    {
+      "$oid": "6b2a3038b956d5c4164d0b24"
+    }
+  ],
+  "updatedAt": {
+    "$date": "2026-12-23T05:17:57.332Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2df5d25e898d3e9778e06a"
+  },
+  "user": {
+    "$oid": "6b2ba28b64c948afcdd0f89e"
+  },
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-12-25T04:49:22.346Z"
+  },
+  "properties": [
+    {
+      "$oid": "6b2a3162b956d5c4164d0b41"
+    },
+    {
+      "$oid": "6b2b7503162c2ba2353ee305"
+    }
+  ],
+  "updatedAt": {
+    "$date": "2026-12-25T04:49:27.984Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2e01265e898d3e9778e06b"
+  },
+  "user": {
+    "$oid": "6b2a2f2be7c6aef622addc36"
+  },
+  "__v": 0,
+  "createdAt": {
+    "$date": "2026-12-25T05:37:42.720Z"
+  },
+  "properties": [
+    {
+      "$oid": "6b2b7503162c2ba2353ee305"
+    },
+    {
+      "$oid": "6b2a3162b956d5c4164d0b41"
+    },
+    {
+      "$oid": "6b2a3149b956d5c4164d0b39"
+    }
+  ],
+  "updatedAt": {
+    "$date": "2026-12-25T08:13:59.157Z"
+  }
+}]

@@ -1,64 +1,29 @@
 const mongoose = require('mongoose')
-const bcrypt = require('bcryptjs')
-const fs = require('fs')
-const path = require('path')
 require('dotenv').config()
 
 const User = require('./src/models/User')
 const Property = require('./src/models/Property')
-const imagekit = require('./config/imagekit')
 
 const categories = [
-    'Amazing Views', 'Cabins', 'Beachfront', 'Mountains',
-    'Farms', 'Amazing Pools', 'Camping', 'Tiny Homes',
-    'Lakefront', 'Castles', 'Countryside', 'Trending'
+    'Amazing Views',
+    'Cabins',
+    'Beachfront',
+    'Mountains',
+    'Farms',
+    'Amazing Pools',
+    'Camping',
+    'Tiny Homes',
+    'Lakefront',
+    'Castles',
+    'Countryside',
+    'Trending'
 ]
 
-// Six actual login accounts
-const demoUsers = [
-    {
-        name: 'Vihaan Deshmukh',
-        email: 'vihaan@gmail.com',
-        password: 'vihaandeshmukh'
-    },
-    {
-        name: 'Siddharth Khanna',
-        email: 'siddharth@gmail.com',
-        password: 'siddharthkhanna'
-    },
-    {
-        name: 'Arun Kapoor',
-        email: 'arun@gmail.com',
-        password: 'arunkapoor'
-    },
-    {
-        name: 'Rohan Malhotra',
-        email: 'rohan@gmail.com',
-        password: 'rohanmalhotra'
-    },
-    {
-        name: 'Karan Mehta',
-        email: 'karan@gmail.com',
-        password: 'karanmehta'
-    },
-    {
-        name: 'Aditya Kulkarni',
-        email: 'aditya@gmail.com',
-        password: 'adityakulkarni'
-    }
-]
+const propertyImages = Array.from({ length: 30 }, (_, i) =>
+    `https://ik.imagekit.io/6c17rkzl2/wanderlust-properties/wanderlust-property-${i + 1}.jpg`
+)
 
-// Alternative host display names
-const alternativeHosts = [
-    'Aarav',
-    'Meera',
-    'Kabir',
-    'Ananya',
-    'Rohan'
-]
-
-const rows = `
-Cliffside Glass Villa,Munnar,7800,0,4.9
+const rows = `Cliffside Glass Villa,Munnar,7800,0,4.9
 Pinewood Cabin,Manali,4200,1,4.8
 Palm Shore House,Gokarna,6100,2,4.7
 Snowline Chalet,Gulmarg,8900,3,4.9
@@ -87,106 +52,56 @@ Forest Whisper Cabin,Ooty,4100,1,4.6
 Fisherman's Veranda,Varkala,3800,2,4.5
 Monastery View Rooms,Leh,4400,3,4.8
 Lakeside A-Frame,Nainital,5900,8,4.7
-Orchard Stone House,Mukteshwar,5100,10,4.9
-`.trim().split('\n')
+Orchard Stone House,Mukteshwar,5100,10,4.9`
 
 async function seedProperties() {
     try {
         await mongoose.connect(process.env.MONGO_URI)
-        console.log('MongoDB Connected')
+        console.log('MongoDB connected')
 
-        // Create or find six users
-        const users = []
+        const existing = await Property.countDocuments()
 
-        for (const data of demoUsers) {
-            let user = await User.findOne({ email: data.email })
-
-            if (!user) {
-                const hashedPassword = await bcrypt.hash(data.password, 10)
-
-                user = await User.create({
-                    name: data.name,
-                    email: data.email,
-                    password: hashedPassword
-                })
-
-                console.log('Created user:', data.email)
-            } else {
-                console.log('User exists:', data.email)
-            }
-
-            users.push(user)
+        if (existing > 0) {
+            console.log(`${existing} properties already exist. Skipping.`)
+            return
         }
 
-        // Migrate 30 properties
-        for (let i = 0; i < rows.length; i++) {
-            const [title, location, price, categoryIndex, rating] =
-                rows[i].split(',')
+        const owner = await User.findOne({
+            isActive: { $ne: false }
+        })
 
+        if (!owner) {
+            console.log('No active user found. Please register first.')
+            return
+        }
+
+        const properties = rows.split('\n').map((row, i) => {
+            const [title, location, price, categoryIndex, rating] = row.split(',')
+            const category = categories[Number(categoryIndex)]
             const guests = 2 + (i % 5)
 
-            const imagePath = path.join(
-                __dirname,
-                '..',
-                'src',
-                'assets',
-                'properties',
-                `property-${i + 1}.jpg`
-            )
-
-            if (!fs.existsSync(imagePath)) {
-                throw new Error(`Image missing: ${imagePath}`)
-            }
-
-            console.log(`Processing ${i + 1}/30: ${title}`)
-
-            // Upload existing local image
-            const uploadResult = await imagekit.upload({
-                file: fs.readFileSync(imagePath),
-                fileName: `wanderlust-property-${i + 1}.jpg`,
-                folder: '/wanderlust-properties',
-                useUniqueFileName: false
-            })
-
-            const propertyData = {
+            return {
                 title,
-                description: `${title} is a ${categories[Number(categoryIndex)].toLowerCase()} stay in ${location}, with space for ${guests} guests, a comfortable living area and a quiet spot to enjoy the surroundings.`,
                 location,
                 price: Number(price),
-                images: [uploadResult.url],
-                category: categories[Number(categoryIndex)],
+                category,
+                rating: Number(rating),
                 guests,
                 bedrooms: Math.ceil(guests / 2),
                 beds: Math.ceil(guests / 2) + (i % 2),
                 bathrooms: 1 + (i % 3),
-                amenities: [
-                    'Wi-Fi',
-                    'Kitchen',
-                    'Free parking',
-                    'Hot water',
-                    i % 2 ? 'Breakfast' : 'Workspace'
-                ],
-                rating: Number(rating),
-                numReviews: 0,
-                owner: users[i % users.length]._id
+                description: `${title} is a ${category.toLowerCase()} stay in ${location}.`,
+                images: [propertyImages[i]],
+                amenities: ['Wi-Fi', 'Kitchen', 'Free parking', 'Hot water'],
+                owner: owner._id
             }
+        })
 
-            await Property.findOneAndUpdate(
-                { title, location },
-                { $set: propertyData },
-                { upsert: true, new: true, runValidators: true }
-            )
-
-            console.log(`Saved: ${title}`)
-            console.log(`Login owner: ${users[i % users.length].name}`)
-            console.log(`Alternative display host: ${alternativeHosts[i % alternativeHosts.length]}`)
-        }
-
-        console.log('\nMigration completed successfully!')
-        console.log('6 users and 30 properties processed.')
+        const result = await Property.insertMany(properties)
+        console.log(`Successfully inserted ${result.length} properties.`)
 
     } catch (error) {
-        console.error('Migration failed:', error)
+        console.error('Seeding failed:', error)
     } finally {
         await mongoose.disconnect()
     }

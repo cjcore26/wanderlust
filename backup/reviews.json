@@ -1,0 +1,20 @@
+[{
+  "_id": {
+    "$oid": "6b2b5969b9507a267564f1ec"
+  },
+  "property": {
+    "$oid": "6b2a3038b956d5c4164d0b24"
+  },
+  "user": {
+    "$oid": "6b2a2f2ce7c6aef622addc38"
+  },
+  "rating": 4,
+  "comment": "this was amazing experience for me and my family it too good..",
+  "createdAt": {
+    "$date": "2026-12-23T05:17:30.007Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-23T05:17:30.007Z"
+  },
+  "__v": 0
+}]

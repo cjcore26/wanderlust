@@ -191,6 +191,14 @@ export const getMyProperties = async () => {
     return response.data.properties
 }
 
+export const getHostBookings = async () => {
+    checkBackend()
+
+    const response = await api.get('/bookings/host-bookings')
+
+    return response.data.bookings
+}
+
 export const updateProperty = async (id, body) => {
     checkBackend()
 
